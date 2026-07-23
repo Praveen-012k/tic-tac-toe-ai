@@ -28,3 +28,6 @@ The board is represented as a list of 9 positions. Each turn, the game checks wh
 Win checking works by comparing all three positions in each of the 8 possible winning combinations (3 rows, 3 columns, 2 diagonals) against each other.
 
 ## Running the Game
+  
+  Python main.py
+
